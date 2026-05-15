@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Me</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"/>
+    <link rel="icon" type="image/png" href="/img/logo.png">
+    <link rel="shortcut icon" type="image/png" href="/img/logo.png">
+    <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+    <section class="nav-section">
+    <nav class="nav">
+        <div id="logo">
+            <a href="index.html">Currency Converter</a>
+        </div>
+        <i id="menu" class="fa-solid fa-bars"></i>
+        <div class="link">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="https://github.com/SAIFDEV-08" target="_blank">GitHub</a>
+            <a href="/contact.html">Contact</a>
+            <a id="mode" href="#">Dark Mode</a>
+        </div>
+    </nav>
+    </section>
+    <section class="header-section">
+        <header>
+            <h1 class="textcenter">Contact Me</h1>
+        </header>
+    </section>
+    <main>
+    <div class="contactcontainer">
+        <div class="contactform">
+            <form action="https://formspree.io/f/mwppbwwq" method="post">
+                <label for="name">Name</label>
+                <input type="text" name="name" id="name" placeholder="Your Name" required>
+
+                <label for="email">Email</label>
+                <input type="email" name="email" id="email" placeholder="Your Email" required>
+
+                <label for="message">Message</label>
+                <textarea name="message" id="message" rows="5" placeholder="Your Message"></textarea>
+
+                <input type="submit" value="Send Message" id="submit-btn">
+            </form>
+        </div>
+    </div>
+    <div class="pageitems">
+        <a href="https://github.com/SAIFDEV-08" target="_blank"><i class="fa-brands fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/mohammed-saif-j-392a942a3" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
+    </div>
+    </main>
+    <footer>
+        <p>© 2025 Saif Dev 08. All rights reserved.</p>
+    </footer>
+    <script src="contact.js"></script>
+</body>
+</html>
